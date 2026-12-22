@@ -1,8 +1,6 @@
 # LeetCode
 
-A collection of my LeetCode solutions as I develop
-my understanding of data structures, algorithms,
-and computational complexity.
+A collection of LeetCode solutions exploring algorithms, data structures, and different approaches to problem-solving.
 
 Solutions are organized by difficulty and include
 documentation, examples, algorithmic explanations,
